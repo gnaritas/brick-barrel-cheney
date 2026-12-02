@@ -214,7 +214,7 @@ dl { margin: 0; }
 .sidecard a { overflow-wrap: anywhere; }
 
 /* menu lists */
-.menulist { margin: 8px 0 0; padding: 0; list-style: none; }
+.menulist { margin: 8px 0 0; padding: 0; list-style: none; max-width: 640px; }
 .menulist li {
   border-bottom: 1px dashed #d8cbae; padding: 15px 2px;
 }
