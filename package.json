@@ -1,0 +1,5 @@
+{
+  "name": "brick-barrel-cheney",
+  "private": true,
+  "scripts": { "start": "node server.js" }
+}
