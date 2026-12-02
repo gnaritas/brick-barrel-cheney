@@ -41,8 +41,8 @@ FOOTER = '''<footer class="site">
     <div class="footgrid">
       <div>
         <div class="bname">Brick &amp; Barrel Sports Bar &amp; Craft Kitchen</div>
-        <p>A rustic sports bar and craft kitchen — exposed brick, tables built from whiskey barrels, and a wall of 75-inch screens.<br>
-        213 N Main St, Cheney, KS 67036.<br>
+        <p>A rustic sports bar and craft kitchen — exposed brick, tables built from whiskey barrels, and a wall of 75-inch screens.</p>
+        <p>213 N Main St, Cheney, KS 67036.<br>
         <a href="mailto:bricknbarrel1898@gmail.com">bricknbarrel1898@gmail.com</a></p>
       </div>
       <div>
