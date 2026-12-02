@@ -168,9 +168,8 @@ main = '''
         <p class="ctas">
           <a class="btn" href="/menu">See the opening menu</a>
           <a class="btn-ghost" href="https://www.facebook.com/profile.php?id=61594878643068" rel="noopener">Follow the opening</a>
-          <a class="btn-ghost" href="https://www.google.com/maps?q=213+N+Main+St,+Cheney,+KS+67036" target="_blank" rel="noopener">Directions</a>
         </p>
-        <p class="here">213 N Main St, Cheney, KS 67036 &middot; opening December 2026 &middot; <a href="mailto:bricknbarrel1898@gmail.com" style="color:#efc06a">bricknbarrel1898@gmail.com</a></p>
+        <p class="here">213 N Main St, Cheney, KS 67036 &middot; opening December 2026 &middot; <a href="mailto:bricknbarrel1898@gmail.com" style="color:#efc06a">bricknbarrel1898@gmail.com</a> &middot; <a href="https://www.google.com/maps?q=213%20N%20Main%20St,%20Cheney,%20KS%2067036" style="color:#efc06a">Get directions</a></p>
       </div>
 ''' + hero_art + '''
     </div>
