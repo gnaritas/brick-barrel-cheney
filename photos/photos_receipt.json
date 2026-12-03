@@ -1,0 +1,48 @@
+{
+ "slug": "brick-barrel-cheney",
+ "biz": "Brick & Barrel Sports Bar & Craft Kitchen",
+ "matched_name": "Bar",
+ "matched_addr": "",
+ "fid": "0x87a4d541073f3ff5:0x138c87798463166e",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-03T13:26:59-0800",
+ "count": 5,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "bytes": 253689,
+   "w": 900,
+   "h": 675,
+   "sha256": "b9cccd493965afb7"
+  },
+  {
+   "file": "photo-2.jpg",
+   "bytes": 127752,
+   "w": 900,
+   "h": 675,
+   "sha256": "0c7684c36f79dc7a"
+  },
+  {
+   "file": "photo-3.jpg",
+   "bytes": 233764,
+   "w": 900,
+   "h": 675,
+   "sha256": "745f80b04afd3ba5"
+  },
+  {
+   "file": "photo-4.jpg",
+   "bytes": 246138,
+   "w": 900,
+   "h": 675,
+   "sha256": "3d27b8a651df9a1e"
+  },
+  {
+   "file": "photo-5.jpg",
+   "bytes": 218840,
+   "w": 900,
+   "h": 675,
+   "sha256": "7dbf7da5a1a58762"
+  }
+ ],
+ "photos_available_on_listing": 10
+}
